@@ -18,6 +18,22 @@
 
 **freephdlabor** is an open-source multiagent framework that automates the complete scientific research lifecycle—from hypothesis generation through experimentation to publication-ready manuscripts.
 
+### 🧬 **NEW: Biostat Research Multi-Agent System**
+
+A fully-functional biostatistics research system is now available! See [`BIOSTAT_SYSTEM_README.md`](BIOSTAT_SYSTEM_README.md) for details.
+
+**Quick Start for Biostat Research:**
+```bash
+python launch_biostat_system.py --task "Design an RCT to test a new treatment"
+```
+
+The biostat system includes specialized tools for:
+- 📊 Statistical Analysis (t-tests, ANOVA, regression, mixed models, power analysis)
+- 📈 Survival Analysis (Kaplan-Meier, Cox regression, hazard ratios)
+- 🔬 Epidemiology (risk ratios, odds ratios, attributable risk, NNT/NNH)
+- 🧬 Genomics (differential expression, GWAS, Hardy-Weinberg equilibrium)
+- 📉 Biostat Visualization (KM curves, forest plots, volcano plots, Manhattan plots)
+
 <p align="center">
   <img src="assets/features.png" alt="freephdlabor core features" width="800">
 </p>
